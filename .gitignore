@@ -11,3 +11,6 @@ data/products/
 data_casaref/
 figures/_*
 results/**/_*
+
+# figures the forward-model notebook saves next to its cached fits
+results/fft/**/science_fig_*
